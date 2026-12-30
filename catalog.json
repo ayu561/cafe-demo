@@ -1,0 +1,170 @@
+{
+  "menu": [
+    {
+      "id": 1,
+      "name": "Classic Cappuccino",
+      "category": "Coffee",
+      "description": "Espresso, silky steamed milk and a soft foam crown.",
+      "price": 16000,
+      "available": 1,
+      "featured": 1
+    },
+    {
+      "id": 2,
+      "name": "Iced Latte",
+      "category": "Coffee",
+      "description": "Double espresso poured over cold milk and ice.",
+      "price": 18000,
+      "available": 1,
+      "featured": 1
+    },
+    {
+      "id": 3,
+      "name": "Flat White",
+      "category": "Coffee",
+      "description": "A balanced double espresso with velvety microfoam.",
+      "price": 17000,
+      "available": 1,
+      "featured": 0
+    },
+    {
+      "id": 4,
+      "name": "Hot Chocolate",
+      "category": "Drinks",
+      "description": "Rich cocoa with warm milk and a little sweetness.",
+      "price": 19000,
+      "available": 1,
+      "featured": 0
+    },
+    {
+      "id": 5,
+      "name": "Peach Iced Tea",
+      "category": "Drinks",
+      "description": "Brewed black tea, peach and a splash of lemon.",
+      "price": 15000,
+      "available": 1,
+      "featured": 1
+    },
+    {
+      "id": 6,
+      "name": "Butter Croissant",
+      "category": "Bakery",
+      "description": "Flaky golden layers, baked fresh each morning.",
+      "price": 14000,
+      "available": 1,
+      "featured": 0
+    },
+    {
+      "id": 7,
+      "name": "Smashed Avocado Toast",
+      "category": "Food",
+      "description": "Sourdough, avocado, cherry tomatoes and herbs.",
+      "price": 29000,
+      "available": 1,
+      "featured": 1
+    },
+    {
+      "id": 8,
+      "name": "Garden Veggie Burger",
+      "category": "Food",
+      "description": "Grilled vegetable patty, lettuce and tangy house sauce.",
+      "price": 26000,
+      "available": 1,
+      "featured": 1
+    },
+    {
+      "id": 9,
+      "name": "Margherita Pizza",
+      "category": "Food",
+      "description": "Tomato, mozzarella and fresh basil on a crisp base.",
+      "price": 34000,
+      "available": 1,
+      "featured": 1
+    },
+    {
+      "id": 10,
+      "name": "Chocolate Brownie",
+      "category": "Bakery",
+      "description": "Warm, fudgy dark chocolate brownie.",
+      "price": 16000,
+      "available": 1,
+      "featured": 0
+    }
+  ],
+  "tables": [
+    {
+      "number": "1",
+      "enabled": 1
+    },
+    {
+      "number": "2",
+      "enabled": 1
+    },
+    {
+      "number": "3",
+      "enabled": 1
+    },
+    {
+      "number": "4",
+      "enabled": 1
+    },
+    {
+      "number": "5",
+      "enabled": 1
+    },
+    {
+      "number": "6",
+      "enabled": 1
+    },
+    {
+      "number": "7",
+      "enabled": 1
+    },
+    {
+      "number": "8",
+      "enabled": 1
+    },
+    {
+      "number": "9",
+      "enabled": 1
+    },
+    {
+      "number": "10",
+      "enabled": 1
+    },
+    {
+      "number": "11",
+      "enabled": 1
+    },
+    {
+      "number": "12",
+      "enabled": 1
+    }
+  ],
+  "services": [
+    {
+      "name": "Bottled water",
+      "description": "Chilled mineral water (500 ml)",
+      "price": 2000,
+      "available": 1
+    },
+    {
+      "name": "Tap water",
+      "description": "A glass of drinking water",
+      "price": 0,
+      "available": 1
+    },
+    {
+      "name": "Napkins",
+      "description": "Fresh paper napkins",
+      "price": 0,
+      "available": 1
+    },
+    {
+      "name": "Call waiter",
+      "description": "A team member will come to your table",
+      "price": 0,
+      "available": 1
+    }
+  ]
+}

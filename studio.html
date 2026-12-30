@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Café Studio · Super admin</title>
+<link rel="stylesheet" href="/studio.css">
+<script type="module" src="/studio.js"></script>
+</head>
+<body>
+<main id="gate">
+<form>
+<div class="mark">✳</div>
+<small>LOCAL SUPER ADMIN</small>
+<h1>Café Studio</h1>
+<p id="hint">Opening the editor…</p>
+<label>Editor password<input id="password" type="password" required minlength="10" maxlength="200" autocomplete="current-password"></label>
+<button class="solid" disabled>Sign in</button>
+<p role="alert"></p>
+<a href="/">Back to website ↗</a>
+</form>
+</main>
+<main id="editor" hidden>
+<header>
+<div class="title"><div class="mark">✳</div>Café Studio</div>
+<span id="status" role="status"></span>
+<button id="revert">Discard</button>
+<button class="solid" id="save">Save changes</button>
+<button id="download" title="Export the saved website for GitHub and Vercel">↓ Download ZIP</button>
+<button id="accounts">Accounts</button>
+<button id="deploy">Deployment Settings</button>
+<button id="logout">Sign out</button>
+</header>
+<aside>
+<small>SUPER ADMIN · LOCAL</small>
+<h2>Site design</h2>
+<p>Select a page above the preview. Click its text or photo to edit it here.</p>
+<details open id="layout">
+<summary>Page sections</summary>
+<p>Drag rows to reorder this page.</p>
+<div id="rows"></div>
+<div class="add"><select id="sectionType" aria-label="New section"></select><button id="add">+ Add</button></div>
+</details>
+<details id="fonts">
+<summary>Fonts</summary>
+<label>Headings &amp; logo<select id="headingFont"></select></label>
+<label>Body &amp; buttons<select id="bodyFont"></select></label>
+</details>
+<details open>
+<summary>Color palette</summary>
+<div id="presets"></div>
+<div id="colors"></div>
+</details>
+<div id="groups"></div>
+</aside>
+<section>
+<nav>
+<select id="page" aria-label="Preview page"></select>
+<div><button id="desktop" aria-pressed="true">Desktop</button><button id="mobile" aria-pressed="false">Mobile</button></div>
+<a href="/" target="_blank" rel="noopener">View website ↗</a>
+</nav>
+<div id="canvas"><iframe title="Website preview"></iframe></div>
+</section>
+</main>
+<dialog id="account-dialog" aria-labelledby="account-title">
+  <div class="account-heading">
+    <div><small>LOCAL SUPER ADMIN</small><h2 id="account-title">Dashboard accounts</h2></div>
+    <button type="button" id="account-close" aria-label="Close accounts">×</button>
+  </div>
+  <p>Edit local logins here. Use Deployment Settings to apply them to Turso. Accounts stay out of the ZIP.</p>
+  <a href="/admin/login" target="_blank" rel="noopener">Open local staff or owner login ↗</a>
+  <details id="live-help">
+    <summary>How do I enable login on Vercel?</summary>
+    <p>Open Deployment Settings and set up your Turso database. Vercel needs only TURSO_DATABASE_URL and TURSO_AUTH_TOKEN for an initialized database. Redeploy after changing these settings.</p>
+  </details>
+  <div id="account-add" hidden><button type="button" data-role="staff">+ Add staff</button><button type="button" data-role="owner">+ Add owner</button></div>
+  <div id="account-list" role="group" aria-label="Select an account"></div>
+  <form id="account-form" hidden method="post" autocomplete="off">
+    <label>Email address<input id="account-email" type="email" autocomplete="off" required maxlength="254"></label>
+    <label>New password<input id="account-new" type="password" autocomplete="new-password" minlength="10" maxlength="200" placeholder="Leave blank to keep the current password"></label>
+    <label id="repeat-label" hidden>Confirm new password<input id="account-repeat" type="password" autocomplete="new-password" maxlength="200"></label>
+    <label>Café Studio password<input id="account-verify" type="password" autocomplete="off" required maxlength="200" placeholder="Confirm with your super admin password"></label>
+    <p id="account-impact"></p>
+    <button type="submit" class="solid" id="account-save">Save login</button>
+  </form>
+  <p id="account-feedback" role="status" aria-live="polite"></p>
+</dialog>
+<dialog id="deployment" aria-labelledby="deployment-title">
+  <div class="account-heading">
+    <div><small>LOCAL SUPER ADMIN</small><h2 id="deployment-title">Deployment settings</h2></div>
+    <button id="deploy-close" aria-label="Close deployment settings">×</button>
+  </div>
+  <p>Connect to the Turso database used by your live website. The token is cleared when you close this panel.</p>
+  <form id="connect-form" method="post" autocomplete="off">
+    <label>Database URL<input id="db-url" required maxlength="255" placeholder="libsql://your-cafe.turso.io" spellcheck="false"></label>
+    <label>Database token<input id="db-token" required type="password" autocomplete="off" maxlength="12000" placeholder="Paste a read/write token"></label>
+    <button class="solid">Test connection</button>
+  </form>
+  <div id="connected" hidden>
+    <strong id="db-name"></strong> <button id="disconnect">Disconnect</button>
+    <h3 id="db-status"></h3>
+    <p id="live-accounts"></p>
+    <form id="publish-accounts" method="post" autocomplete="off">
+      <div id="deploy-choices"></div>
+      <p id="deploy-impact"></p>
+      <label>Confirm with your Studio password<input type="password" id="deploy-password" required autocomplete="off" maxlength="200"></label>
+      <button class="solid" id="deploy-apply"></button>
+    </form>
+  </div>
+  <p id="deploy-feedback" role="status" aria-live="polite"></p>
+  <details><summary>One-time Vercel setup</summary>
+    <p>In your Vercel project, set <b>TURSO_DATABASE_URL</b> and <b>TURSO_AUTH_TOKEN</b> for Production to this database’s URL and token, then redeploy. If already set, leave them in place.</p>
+    <p>Once initialized, the live site reads accounts from Turso. No login passwords are needed in Vercel. Never upload tokens to GitHub.</p>
+  </details>
+  <button id="deploy-download">Download website ZIP</button>
+</dialog>
+</body></html>

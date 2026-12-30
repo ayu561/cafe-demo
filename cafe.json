@@ -1,0 +1,59 @@
+{
+  "signature": "COFFEE · KITCHEN",
+  "intro": "YOUR NEIGHBOURHOOD CAFÉ",
+  "menuButton": "Explore menu",
+  "headline": "Good coffee.",
+  "headlineEmphasis": "Better days.",
+  "photoTitle": "Freshly brewed",
+  "photoNote": "Every single day.",
+  "favorites": "",
+  "visitTitle": "Your seat is waiting.",
+  "menuTitle": "Made with care.",
+  "menuNote": "Find your next favourite, from the first sip to the last bite.",
+  "storyTitle": "A little good in every day.",
+  "story": "From the espresso we dial in each morning to the dishes we bring to your table, we believe little details make a big difference. Take your time, settle in and make yourself at home.",
+  "contactTitle": "Come, stay a while.",
+  "contactNote": "We're always happy to see you.",
+  "logo": "",
+  "layouts": {
+    "/": [
+      "hero",
+      "featured",
+      "visit"
+    ],
+    "/menu": [
+      "menu"
+    ],
+    "/about": [
+      "story"
+    ],
+    "/contact": [
+      "contact"
+    ]
+  },
+  "headingFont": "Georgia",
+  "bodyFont": "Modern",
+  "noteTitle": "This week at the café",
+  "noteText": "Ask us about the seasonal special.",
+  "spotTitle": "Coffee club",
+  "spotText": "Join us for a weekend tasting.",
+  "theme": {
+    "green": "#254837",
+    "gold": "#b97243",
+    "cream": "#f7f3eb",
+    "paper": "#fffdf8",
+    "dark": "#25382e"
+  },
+  "name": "Morrow Café",
+  "tagline": "Good coffee. Better days.",
+  "description": "A small neighbourhood café for slow mornings, thoughtful food and the good company in between.",
+  "address": "12 Garden Lane, Bengaluru",
+  "hours": "Every day, 8 AM – 10 PM",
+  "phone": "+91 90000 00000",
+  "email": "hello@morrow.example",
+  "currency": "INR",
+  "timeZone": "Asia/Kolkata",
+  "tables": 12,
+  "hero": "/assets/cafe-hero.png",
+  "exported": true
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {"source": "/api/:route*", "destination": "/api/handler?route=:route*"},
+    {"source": "/menu", "destination": "/index.html"},
+    {"source": "/about", "destination": "/index.html"},
+    {"source": "/contact", "destination": "/index.html"},
+    {"source": "/admin/:path*", "destination": "/index.html"},
+    {"source": "/order/:path*", "destination": "/index.html"}
+  ]
+}
